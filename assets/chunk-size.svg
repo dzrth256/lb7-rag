@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="440" viewBox="0 0 980 440">
+<rect width="980" height="440" rx="18" fill="#F8F9FC"/>
+<text x="22.0" y="32.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#7055C7" text-anchor="start">Чому менші фрагменти шукаються точніше</text>
+<text x="22.0" y="56.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6B6880" text-anchor="start">Запитання: «Яку вразливість Claude Code пов'язано з файлом налаштувань у репозиторії, який змінює режим дозволів?»</text>
+<text x="22.0" y="88.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8C88A3" text-anchor="start">Фрагменти по 1500 символів: увесь розділ - один фрагмент</text>
+<text x="522.0" y="88.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8C88A3" text-anchor="start">Фрагменти по 500 символів: той самий розділ - п'ять фрагментів</text>
+<rect x="20" y="100" width="440" height="260" rx="12" fill="#FFFFFF" stroke="#9B2C48" stroke-width="1.4"/>
+<rect x="28" y="323" width="424" height="24" rx="6" fill="#FAEEDA" stroke="#EF9F27" stroke-width="1"/>
+<text x="40.0" y="130.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Grant agents the minimum tools required…</text>
+<text x="40.0" y="160.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Implement per-tool permission scoping…</text>
+<text x="40.0" y="190.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Use separate tool sets for trust levels…</text>
+<text x="40.0" y="220.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Require explicit tool authorization…</text>
+<text x="40.0" y="250.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Grant or widen permissions only through…</text>
+<text x="40.0" y="280.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">   Example: GitHub Copilot (CVE-2025-53773)</text>
+<text x="40.0" y="310.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3B3F52" text-anchor="start">- Treat project configuration as untrusted…</text>
+<text x="40.0" y="340.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262A38" text-anchor="start">   Example: Claude Code (CVE-2026-33068)</text>
+<rect x="520" y="112" width="330" height="116" rx="9" fill="#FFFFFF" stroke="#DCD6F2" stroke-width="1.3"/>
+<text x="534.0" y="130.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Grant agents the minimum tools required…</text>
+<text x="534.0" y="160.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Implement per-tool permission scoping…</text>
+<text x="534.0" y="190.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Use separate tool sets for trust levels…</text>
+<text x="534.0" y="220.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Require explicit tool authorization…</text>
+<rect x="520" y="232" width="330" height="26" rx="9" fill="#FFFFFF" stroke="#DCD6F2" stroke-width="1.3"/>
+<text x="534.0" y="250.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Grant or widen permissions only through…</text>
+<rect x="520" y="262" width="330" height="26" rx="9" fill="#FFFFFF" stroke="#DCD6F2" stroke-width="1.3"/>
+<text x="534.0" y="280.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">Example: GitHub Copilot (CVE-2025-53773)</text>
+<rect x="520" y="292" width="330" height="26" rx="9" fill="#FFFFFF" stroke="#9C8FD6" stroke-width="1.3"/>
+<text x="534.0" y="310.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3B3F52" text-anchor="start">- Treat project configuration as untrusted…</text>
+<rect x="864" y="292" width="96" height="26" rx="9" fill="#EDEAF8"/>
+<text x="912.0" y="304.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B3B8A" text-anchor="middle">0.532</text>
+<text x="912.0" y="318.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4B3B8A" text-anchor="middle">3-тє місце</text>
+<rect x="520" y="322" width="330" height="26" rx="9" fill="#FFFFFF" stroke="#1F6B3A" stroke-width="1.3"/>
+<rect x="526" y="326" width="318" height="18" rx="6" fill="#FAEEDA"/>
+<text x="534.0" y="340.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#262A38" text-anchor="start">Example: Claude Code (CVE-2026-33068)</text>
+<rect x="864" y="322" width="96" height="26" rx="9" fill="#E3F5E8"/>
+<text x="912.0" y="334.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F6B3A" text-anchor="middle">0.648</text>
+<text x="912.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#1F6B3A" text-anchor="middle">1-ше місце</text>
+<rect x="20" y="374" width="440" height="46" rx="10" fill="#FBE3E8"/>
+<text x="240.0" y="394.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9B2C48" text-anchor="middle">фрагмент не потрапив до шести знайдених</text>
+<text x="240.0" y="410.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9B2C48" text-anchor="middle">його схожість нижча, ніж у шостого (0.515)</text>
+<rect x="520" y="374" width="440" height="46" rx="10" fill="#E3F5E8"/>
+<text x="740.0" y="402.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F6B3A" text-anchor="middle">фрагмент із відповіддю - перший у видачі</text>
+</svg>
